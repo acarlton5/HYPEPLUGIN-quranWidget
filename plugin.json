@@ -1,0 +1,18 @@
+{
+  "id": "quranWidget",
+  "name": "Quran Widget",
+  "description": "Shows a random Quranic Ayah / verse on the desktop",
+  "version": "1.1.2",
+  "author": "MezoAhmedII",
+  "icon": "prayer_times",
+  "type": "desktop",
+  "capabilities": [
+    "desktop-widget"
+  ],
+  "component": "./QuranWidget.qml",
+  "settings": "./QuranWidgetSettings.qml",
+  "permissions": [
+    "settings_read",
+    "settings_write"
+  ]
+}
